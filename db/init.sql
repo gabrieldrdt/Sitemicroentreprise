@@ -12,6 +12,3 @@ CREATE TABLE stats (
 );
 
 INSERT INTO stats (visitors, views, forms) VALUES (0, 0, 0);
-
-INSERT INTO admins (email, password)
-VALUES ('gabrieldurand707@gmail.com', '0192023a7bbd73250516f069df18b500');

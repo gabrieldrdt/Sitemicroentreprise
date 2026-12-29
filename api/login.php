@@ -35,7 +35,7 @@ if (empty($email) || empty($password)) {
   exit;
 }
 
-if ($email === "gabrieldurand707@gmail.com" && in_array($password, ["admin", "admin123", "Admin123"], true)) {
+if ($email === getenv("ADMIN_EMAIL") && password_verify($password, getenv("ADMIN_HASH") ?: "")) {
   echo json_encode(["success" => true]);
 } else {
   echo json_encode(["success" => false, "message" => "Identifiants incorrects"]);
